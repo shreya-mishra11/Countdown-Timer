@@ -1,0 +1,29 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.timeLabel {
+  display: flex;
+  justify-content: space-around;
+}
+
+.timeInputs {
+  display: flex;
+  justify-content: space-around;
+}
+.buttons {
+  display: flex;
+  margin-top: 50px;
+  justify-content: space-around;
+}
+.btn-1 {
+  height: 30px;
+  width: 100px;
+}
+.btn-2 {
+  height: 30px;
+  width: 100px;
+}
+.input {
+  text-align: center;
+}
